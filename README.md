@@ -19,7 +19,7 @@
   [ OK ]  STATUS............... IMMUNE
   [ OK ]  ROLE................. GAME DEV // FULL-STACK DEV // AI DEV // AI FINANCE
   [ OK ]  LOADOUT SPECIALTY.... Godot, gameplay systems, full-stack web (Go, JS), AI tools, AI finance
-  [ !! ]  ACTIVE CAMPAIGN...... [REDACTED] — sealed under contract (NDA)
+  [ OK ]  ACTIVE CAMPAIGN...... Ragnarok Online Landverse Classic
 
 > scan complete. proceed to safe house.
 ```
